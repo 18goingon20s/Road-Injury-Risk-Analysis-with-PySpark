@@ -57,9 +57,8 @@ PySpark, Databricks (serverless, Spark 4.2.0), Parquet, Delta Lake
 
 ## Files
 
-The notebook, report and slides are in Thai.
+The notebook and report are in Thai.
 
 - `CS346_G3_Notebook.ipynb` – full team notebook (Parts 0, A–E) with all outputs saved, so it can be reviewed without rerunning
 - `README_TH.pdf` – original team README in Thai, with full setup and rerun instructions for Databricks
 - `[report].pdf` – project report
-- `[slides].pdf` – project presentation
